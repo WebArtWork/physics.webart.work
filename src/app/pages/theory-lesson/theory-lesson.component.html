@@ -1,7 +1,19 @@
 <article class="mx-auto flex w-full max-w-2xl flex-col gap-6 px-4 pb-10 pt-4 sm:px-6">
 	<header class="flex flex-col gap-2">
 		<h1 class="text-2xl font-semibold tracking-tight">{{ theory.title[lang()] }}</h1>
-		<p class="text-sm text-mute">{{ group.label | t }} · #{{ theory.n }}</p>
+		<p class="text-sm text-mute">{{ groupTitle() }} · #{{ theory.n }}</p>
+		@if (review; as checked) {
+			<p class="text-sm text-mute">
+				{{ 'Checked by {by}, {date}' | t: { by: checked.by, date: checked.date } }}
+			</p>
+		} @else {
+			<p class="ds-alert m-0">
+				{{
+					'Draft: a teacher has not checked this lesson yet. If you see a mistake, tell us.'
+						| t
+				}}
+			</p>
+		}
 	</header>
 
 	<section class="flex flex-col gap-3" aria-labelledby="short-title">
@@ -67,6 +79,7 @@
 			{{ 'Print' | t }}
 		</button>
 	</div>
+	<p><app-ask-link [path]="'/theory/' + theory.slug" [title]="theory.title[lang()]" /></p>
 
 	<nav
 		class="flex justify-between gap-3 border-t border-line pt-4 text-sm print:hidden"

@@ -5,17 +5,17 @@ export type Bilingual<T = string> = Record<Lang, T>;
 
 /** The seven parts of a full theory, in display order. */
 export const FULL_KEYS = [
-	'origin',
-	'core',
-	'components',
-	'apply',
+	'idea',
+	'rules',
+	'method',
 	'example',
-	'limits',
+	'mistakes',
+	'practice',
 	'related',
 ] as const;
 export type FullKey = (typeof FULL_KEYS)[number];
 
-/** One theory as generated from content/theories by tools/theory/import-md.mjs. */
+/** One theory as made from content/theories by `edu-content import`. */
 export interface Theory {
 	n: number;
 	slug: string;
@@ -38,6 +38,8 @@ export interface TheoryIndexItem {
 export interface TheoryGroup {
 	id: string;
 	label: string;
+	/** The label in Ukrainian. */
+	labelUa?: string;
 	/** First and last theory number in the block. */
 	from: number;
 	to: number;

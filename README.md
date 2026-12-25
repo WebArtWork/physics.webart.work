@@ -1,31 +1,38 @@
 # Physics
 
-Physics learning at https://physics.webart.work, built with Angular 22 and prerendered pages.
+https://physics.webart.work: lessons in English and Ukrainian with practice questions. An app of
+[EduDB](https://edudb.webart.work), moved onto the shell of `@wawjs/create-edu-app`.
 
-## Content
+- **Lessons**: 171 theories in 18 topics, a short and a detailed version of each, study marks, print pages.
+- **Practice**: 30 of the lessons, the main topics of НМТ, have 8 questions each. Rounds by topic or mixed, a rating, ranks, a day streak, and missed questions that come back after 1, 3
+  and 7 days. **Climb** is an endless stream near your rating.
+- **World**: a 3D hall with a room for every topic, with the lessons that have questions.
+- **Report or ask** next to every lesson and answer writes to the people of the app on EduDB.
 
-171 English/Ukrainian theories from the supplied ZIP archives are preserved byte-for-byte in `content/theories/001.md` through `171.md`. Each has short and detailed versions. Topic boundaries are in `content/theory-groups.json`.
+Progress is kept in the browser. Classes and races are not in the starter.
 
-Run `npm run theories:import` after editing content, then `npm run build:seo` to build and regenerate metadata and the sitemap.
+## Working on it
 
-## Features
+`npm install`, then `npm run theories:import` and `npm start`.
 
-Topic navigation, bilingual short/full lesson pages, related theories, previous/next navigation, study marks stored in the browser, and short/full print views. Google/Apple sign-in and appearance/language preferences use the existing shared components. Exercises and virtual experiments are not included in this content release.
+| Command | What it does |
+|---|---|
+| `npm run theories:lint -- <files>` | Checks single lesson or question files while you write them. |
+| `npm run theories:import` | Turns `content` into the data of the app. Run it after every edit of `content`. |
+| `npm run check:practice` | Checks every question and every generated problem. |
+| `npm run build:seo` | Import, production build into `dist/app/browser`, sitemap, and checks of the built pages. |
+
+A push to `master` deploys to GitHub Pages. The formats of lessons and questions are in the
+[README of @wawjs/edu-content](https://github.com/WebArtWork/edu-packages/tree/master/packages/edu-content).
+
+## Adding questions to more lessons
+
+Add `content/questions/NNN.md` with 8 questions and run `npm run check:practice`. The lesson then appears in Practice,
+Climb and the World by itself.
 
 ## Appearance
 
-Interior light mode and Ember dark mode, selected by the user from Better Design. The app keeps its Angular framework and semantic component classes.
+Physics keeps its own look: Interior light and Ember dark themes (`src/styles/_physics*.scss`, notes in
+`.better-design/app-review.md`).
 
-## Development
-
-`npm ci` then `npm start`. Production output: `dist/app/browser`. Source: https://github.com/WebArtWork/physics.webart.work.
-
-## Native apps
-
-The native identities are `work.webart.physics`. Before a native release, provision Physics-specific Firebase clients and supply `android/app/google-services.json` and `ios/App/App/GoogleService-Info.plist`, then run Capacitor sync and the platform builds. The web app uses the shared learning Firebase project (`learning-c2766`). Native signing and native builds were not verified on this Windows host. The native workflow is manual; a web push does not launch the copied chess Fastlane release.
-
-## Content integrity and checks
-
-`npm run check:content` verifies all 171 Markdown originals against the import manifest. The production SEO build also checks all lesson routes and the complete printable English content. One long sentence in lesson 1 is split in generated English display data for readability; its Markdown original and worked example are preserved.
-
-The UI uses Interior light and Ember dark catalog tokens with Angular components and a consistent Iconoir family. Accessibility adjustments darken the light secondary text and use dark text on the orange action fill. Visual review notes are in `.better-design/app-review.md`.
+License: GPL-3.0-or-later.

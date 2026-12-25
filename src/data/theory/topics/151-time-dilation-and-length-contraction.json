@@ -31,21 +31,21 @@
 	},
 	"full": {
 		"en": {
-			"origin": "Einstein derived these consequences of special relativity in 1905. Measurements using particle lifetimes and precision clocks have repeatedly confirmed relativistic timing; GPS navigation also requires corrections from general relativity.",
-			"core": "Proper time Δτ is measured by one clock present at both events. Proper length L₀ is measured in the object's rest frame. An observer seeing the clock and rod move obtains a longer interval between clock ticks and a shorter parallel length; transverse dimensions do not contract.",
-			"components": "γ = 1/√(1 − v²/c²); Δt = γΔτ; L = L₀/γ. Speeds v and c are in m/s; times in seconds and lengths in metres. These relations compare inertial frames with constant relative speed.",
-			"apply": "Identify which clock is at rest with respect to both measured events. For length, establish which frame contains the stationary rod and measure its endpoints simultaneously in the observing frame. Use the same γ consistently.",
-			"example": "At v = 0.80c, γ = 1/√(1 − 0.64) = 5/3 ≈ 1.67. A rod with L₀ = 3.0 m has observed parallel length L = 3.0 m/(5/3) = 1.8 m. Try it: observed interval for proper time 6.0 s? (10.0 s.)",
-			"limits": "Do not confuse proper time with time measured in an arbitrary frame. Length contraction acts along motion; acceleration and gravity need additional analysis.",
+			"idea": "Einstein derived these consequences of special relativity in 1905. Measurements using particle lifetimes and precision clocks have repeatedly confirmed relativistic timing; GPS navigation also requires corrections from general relativity.",
+			"rules": "Proper time Δτ is measured by one clock present at both events. Proper length L₀ is measured in the object's rest frame. An observer seeing the clock and rod move obtains a longer interval between clock ticks and a shorter parallel length; transverse dimensions do not contract.",
+			"method": "γ = 1/√(1 − v²/c²); Δt = γΔτ; L = L₀/γ. Speeds v and c are in m/s; times in seconds and lengths in metres. These relations compare inertial frames with constant relative speed.",
+			"example": "Identify which clock is at rest with respect to both measured events. For length, establish which frame contains the stationary rod and measure its endpoints simultaneously in the observing frame. Use the same γ consistently.",
+			"mistakes": "At v = 0.80c, γ = 1/√(1 − 0.64) = 5/3 ≈ 1.67. A rod with L₀ = 3.0 m has observed parallel length L = 3.0 m/(5/3) = 1.8 m. Try it: observed interval for proper time 6.0 s? (10.0 s.)",
+			"practice": "Do not confuse proper time with time measured in an arbitrary frame. Length contraction acts along motion; acceleration and gravity need additional analysis.",
 			"related": "Postulates of Special Relativity (#150); Relativistic Velocity Addition (#152); Mass–Energy Equivalence (#153)"
 		},
 		"ua": {
-			"origin": "Ейнштейн вивів ці наслідки 1905 року. Їх підтверджують вимірювання часу життя частинок і точні годинники. Для GPS також потрібні поправки загальної теорії відносності.",
-			"core": "Власний час Δτ вимірює один годинник, присутній в обох подіях. Власну довжину L₀ вимірюють у системі спокою тіла. Для спостерігача, відносно якого вони рухаються, проміжок між цоканнями більший, а довжина вздовж руху менша. Поперечні розміри не скорочуються.",
-			"components": "γ = 1/√(1 − v²/c²); Δt = γΔτ; L = L₀/γ. Швидкості v і c у м/с, час у секундах, довжина в метрах. Формули описують інерціальні системи зі сталою відносною швидкістю.",
-			"apply": "Знайдіть годинник, який перебуває в місці обох подій, щоб визначити власний час. Для довжини встановіть систему спокою тіла, а положення його кінців у рухомій системі вимірюйте одночасно.",
-			"example": "За v = 0,80c маємо γ = 1/√(1 − 0,64) = 5/3 ≈ 1,67. Стержень із L₀ = 3,0 м має поздовжню довжину L = 3,0 м/(5/3) = 1,8 м. Спробуйте самі: інтервал для власного часу 6,0 с? (10,0 с.)",
-			"limits": "Не плутайте власний час із довільним інтервалом у чужій системі. Скорочення довжини відбувається вздовж руху; прискорення і гравітація потребують окремого аналізу.",
+			"idea": "Ейнштейн вивів ці наслідки 1905 року. Їх підтверджують вимірювання часу життя частинок і точні годинники. Для GPS також потрібні поправки загальної теорії відносності.",
+			"rules": "Власний час Δτ вимірює один годинник, присутній в обох подіях. Власну довжину L₀ вимірюють у системі спокою тіла. Для спостерігача, відносно якого вони рухаються, проміжок між цоканнями більший, а довжина вздовж руху менша. Поперечні розміри не скорочуються.",
+			"method": "γ = 1/√(1 − v²/c²); Δt = γΔτ; L = L₀/γ. Швидкості v і c у м/с, час у секундах, довжина в метрах. Формули описують інерціальні системи зі сталою відносною швидкістю.",
+			"example": "Знайдіть годинник, який перебуває в місці обох подій, щоб визначити власний час. Для довжини встановіть систему спокою тіла, а положення його кінців у рухомій системі вимірюйте одночасно.",
+			"mistakes": "За v = 0,80c маємо γ = 1/√(1 − 0,64) = 5/3 ≈ 1,67. Стержень із L₀ = 3,0 м має поздовжню довжину L = 3,0 м/(5/3) = 1,8 м. Спробуйте самі: інтервал для власного часу 6,0 с? (10,0 с.)",
+			"practice": "Не плутайте власний час із довільним інтервалом у чужій системі. Скорочення довжини відбувається вздовж руху; прискорення і гравітація потребують окремого аналізу.",
 			"related": "Постулати спеціальної теорії відносності (#150); Релятивістський закон додавання швидкостей (#152); Взаємозв’язок маси та енергії (#153)"
 		}
 	}

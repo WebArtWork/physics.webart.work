@@ -11,11 +11,14 @@
 				}}
 			</p>
 			<p class="text-sm text-mute">
-				{{ 'English and Ukrainian. Short and detailed explanations.' | t }}
+				{{ 'English and Ukrainian. Short and detailed explanations, with practice.' | t }}
 			</p>
-			<a class="ds-btn ds-btn-primary" [routerLink]="['/theory', sample.slug]">{{
-				'Start learning' | t
-			}}</a>
+			<div class="flex flex-wrap gap-2">
+				<a class="ds-btn ds-btn-primary" [routerLink]="['/theory', sample.slug]">{{
+					'Start learning' | t
+				}}</a>
+				<a class="ds-btn ds-btn-outline" routerLink="/practice">{{ 'Start practising' | t }}</a>
+			</div>
 		</header>
 		<section class="ds-card flex flex-col gap-4 p-6" aria-labelledby="sample-title">
 			<h2 id="sample-title" class="m-0! text-xl font-semibold leading-snug">

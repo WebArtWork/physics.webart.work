@@ -4,8 +4,8 @@ import type { User } from 'firebase/auth';
 import { AccountService } from '../account/account.service';
 import { FirebaseService } from '../firebase/firebase.service';
 
-/** Progress kept in the browser (daily, rating and pawns, puzzle practice, review queue, theory lessons); removed with the account. */
-const LOCAL_PROGRESS_KEYS = ['physics_theory'];
+/** Progress kept in the browser: studied theories, practice results and the World. Removed with the account. */
+const LOCAL_PROGRESS_KEYS = ['physics_theory', 'physics_progress', 'physics_world'];
 
 /** Google and Apple sign-in through Firebase Auth. */
 @Service()
