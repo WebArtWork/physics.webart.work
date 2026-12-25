@@ -3,6 +3,6 @@ import { THEORY_LOADERS } from './theory.loaders';
 
 export async function loadTheory(slug: string): Promise<Theory> {
 	const loader = THEORY_LOADERS[slug];
-	if (!loader) throw new Error('Unknown physics theory');
+	if (!loader) throw new Error('Unknown theory');
 	return (await loader()).default as Theory;
 }

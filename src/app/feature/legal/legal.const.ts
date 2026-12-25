@@ -4,6 +4,14 @@ export const CONTACT_EMAIL = 'ceo@webart.work';
 /** This app's source code, published under the GPL. */
 export const SOURCE_URL = 'https://github.com/WebArtWork/physics.webart.work';
 
+/** The EduDB page that sends a private message to the people of this app, with what it is about filled in. */
+export function askUrl(about: Record<'lang' | 'path' | 'title' | 'question', string>): string {
+	const params = new URLSearchParams({ app: 'physics' });
+	// EduDB keeps the first 300 characters of the title
+	for (const [name, value] of Object.entries(about)) if (value) params.set(name, value.slice(0, 300));
+	return `https://edudb.webart.work/ask/?${params}`;
+}
+
 export interface Credit {
 	name: string;
 	/** What it does in this app. English; the licenses page translates it, like `author`. */
@@ -19,7 +27,7 @@ export interface Credit {
 export const CREDITS: Credit[] = [
 	{
 		name: 'Iconoir',
-		use: 'Interface icons and Physics brand mark.',
+		use: 'Interface icons.',
 		author: 'Luca Burgio and contributors',
 		license: 'MIT',
 		url: 'https://iconoir.com',

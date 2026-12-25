@@ -2,18 +2,18 @@
 	"_id": "",
 	"name": "Physics",
 	"title": "Physics | Understand how the universe works",
-	"description": "171 physics theories in English and Ukrainian, with short explanations, detailed lessons, formulas and worked examples.",
+	"description": "171 physics theories in English and Ukrainian, with short explanations, detailed lessons, formulas, worked examples and practice.",
 	"image": "https://physics.webart.work/logo.svg",
 	"siteUrl": "https://physics.webart.work",
 	"defaultSeo": {
 		"image": "/seo/physics.jpg",
 		"title": "Physics | Understand how the universe works",
-		"description": "171 physics theories in English and Ukrainian, with short explanations, detailed lessons, formulas and worked examples."
+		"description": "171 physics theories in English and Ukrainian, with short explanations, detailed lessons, formulas, worked examples and practice."
 	},
 	"pageSeo": {
 		"/": {
 			"title": "Physics | Understand how the universe works",
-			"description": "171 physics theories in English and Ukrainian, with short explanations, detailed lessons, formulas and worked examples.",
+			"description": "171 physics theories in English and Ukrainian, with short explanations, detailed lessons, formulas, worked examples and practice.",
 			"image": "/seo/physics.jpg"
 		},
 		"/theory": {
@@ -22,16 +22,31 @@
 			"image": "/seo/physics.jpg"
 		},
 		"/theory/print/short": {
-			"title": "Print short physics theories",
+			"title": "Print short Physics theories",
 			"robots": "noindex, nofollow"
 		},
 		"/theory/print/full": {
-			"title": "Print full physics theories",
+			"title": "Print full Physics theories",
 			"robots": "noindex, nofollow"
+		},
+		"/practice": {
+			"title": "Physics practice",
+			"description": "Physics questions on the main lessons, checked instantly, with a rating that follows your progress.",
+			"image": "/seo/physics.jpg"
+		},
+		"/climb": {
+			"title": "Physics climb",
+			"description": "Physics questions matched to your rank: answer one and you climb, miss one and you drop.",
+			"image": "/seo/physics.jpg"
+		},
+		"/world": {
+			"title": "Physics World",
+			"description": "Walk through a hall with a room for every topic: read the theories and answer questions at the tables.",
+			"image": "/seo/physics.jpg"
 		},
 		"/privacy": {
 			"title": "Privacy policy",
-			"description": "How Physics handles account information and study marks.",
+			"description": "How Physics handles account information and study progress.",
 			"image": "/seo/physics.jpg"
 		},
 		"/support": {

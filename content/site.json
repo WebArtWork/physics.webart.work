@@ -1,0 +1,63 @@
+{
+	"name": "Physics",
+	"title": "Physics | Understand how the universe works",
+	"description": "{theories} physics theories in English and Ukrainian, with short explanations, detailed lessons, formulas, worked examples and practice.",
+	"siteUrl": "https://physics.webart.work",
+	"image": "/seo/physics.jpg",
+	"logo": "/logo.svg",
+	"pages": {
+		"/theory": {
+			"title": "Physics theories",
+			"description": "Explore all {theories} physics theories across {topics} topics, from measurement and motion to quantum and nuclear physics.",
+			"image": "/seo/physics.jpg"
+		},
+		"/theory/print/short": {
+			"title": "Print short Physics theories",
+			"robots": "noindex, nofollow"
+		},
+		"/theory/print/full": {
+			"title": "Print full Physics theories",
+			"robots": "noindex, nofollow"
+		},
+		"/practice": {
+			"title": "Physics practice",
+			"description": "Physics questions on the main lessons, checked instantly, with a rating that follows your progress.",
+			"image": "/seo/physics.jpg"
+		},
+		"/climb": {
+			"title": "Physics climb",
+			"description": "Physics questions matched to your rank: answer one and you climb, miss one and you drop.",
+			"image": "/seo/physics.jpg"
+		},
+		"/world": {
+			"title": "Physics World",
+			"description": "Walk through a hall with a room for every topic: read the theories and answer questions at the tables.",
+			"image": "/seo/physics.jpg"
+		},
+		"/privacy": {
+			"title": "Privacy policy",
+			"description": "How Physics handles account information and study progress.",
+			"image": "/seo/physics.jpg"
+		},
+		"/support": {
+			"title": "Support",
+			"description": "Contact the Physics learning platform team.",
+			"image": "/seo/physics.jpg"
+		},
+		"/licenses": {
+			"title": "Licenses and credits",
+			"description": "Software licenses and credits for Physics.",
+			"image": "/seo/physics.jpg"
+		},
+		"/sign-in": {
+			"title": "Sign in",
+			"robots": "noindex, nofollow",
+			"image": "/seo/physics.jpg"
+		},
+		"/profile": {
+			"title": "Your Physics profile",
+			"robots": "noindex, nofollow",
+			"image": "/seo/physics.jpg"
+		}
+	}
+}

@@ -9,6 +9,8 @@ export interface NavLink {
 }
 
 export const NAV_LINKS: NavLink[] = [
-	{ label: 'Home', path: '/', icon: 'library', matches: ['/'] },
 	{ label: 'Theory', path: '/theory', icon: 'study' },
+	{ label: 'Practice', path: '/practice', icon: 'check' },
+	{ label: 'Climb', path: '/climb', icon: 'library' },
+	{ label: 'World', path: '/world', icon: 'globe' },
 ];

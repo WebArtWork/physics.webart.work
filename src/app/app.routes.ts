@@ -66,6 +66,37 @@ export const routes: Routes = [
 		],
 	},
 	{
+		path: 'practice',
+		children: [
+			{
+				path: '',
+				pathMatch: 'full',
+				data: page('/practice', 'Practice'),
+				loadComponent: () =>
+					import('./pages/practice/practice.component').then((m) => m.PracticeComponent),
+			},
+			{
+				// a topic id, 'mixed' or 'review'
+				path: ':scope',
+				data: { pageName: 'Practice', meta: buildRouteMeta(companyProfile, '/practice') },
+				loadComponent: () =>
+					import('./pages/practice-run/practice-run.component').then(
+						(m) => m.PracticeRunComponent,
+					),
+			},
+		],
+	},
+	{
+		path: 'climb',
+		data: page('/climb', 'Climb'),
+		loadComponent: () => import('./pages/climb/climb.component').then((m) => m.ClimbComponent),
+	},
+	{
+		path: 'world',
+		data: page('/world', 'World'),
+		loadComponent: () => import('./pages/world/world.component').then((m) => m.WorldComponent),
+	},
+	{
 		path: 'privacy',
 		data: page('/privacy', 'Privacy'),
 		loadComponent: () =>

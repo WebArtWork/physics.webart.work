@@ -9,6 +9,10 @@
 	<section class="flex flex-col gap-3">
 		<h2 class="m-0! -mb-1! text-lg font-semibold tracking-tight">{{ 'Contact us' | t }}</h2>
 		<p class="leading-relaxed">
+			{{ 'Write to the people who make the app, and read their answer, on EduDB:' | t }}
+			<app-ask-link />
+		</p>
+		<p class="leading-relaxed">
 			{{ 'Email' | t }} <a [href]="'mailto:' + email">{{ email }}</a>
 			{{
 				'with a question, a bug report or an idea. We usually reply within 3 working days.'
@@ -66,7 +70,7 @@
 		</p>
 
 		<h3 class="m-0! text-base font-semibold">
-			{{ 'The site does not load or a formula looks wrong.' | t }}
+			{{ 'The site does not load or a solution looks wrong.' | t }}
 		</h3>
 		<p class="leading-relaxed">
 			{{
@@ -78,7 +82,7 @@
 		<h3 class="m-0! text-base font-semibold">{{ 'Where do the theories come from?' | t }}</h3>
 		<p class="leading-relaxed">
 			{{
-				'They are our own summaries of classical mechanics and machine design. Check the numbers before you build anything that carries a load.'
+				'They are our own summaries of the school programme. If you find a mistake in a theory or a question, write to us.'
 					| t
 			}}
 			<a routerLink="/licenses">{{ 'Licenses and credits' | t }}</a>
