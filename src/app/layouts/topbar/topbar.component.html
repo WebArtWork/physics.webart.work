@@ -6,13 +6,13 @@
 	>
 		<div class="flex min-w-0 items-center sm:gap-2.5">
 			<a
-				class="brand-home inline-flex size-9 shrink-0 items-center justify-center rounded-lg no-underline sm:size-10"
+				class="brand-home inline-flex size-11 shrink-0 items-center justify-center rounded-lg no-underline"
 				routerLink="/"
 				[attr.aria-label]="'Dashboard' | t"
 			>
 				<img
 					class="size-8 rounded-lg"
-					ngSrc="logo.svg"
+					ngSrc="icon-192.png"
 					width="32"
 					height="32"
 					alt=""
@@ -26,7 +26,7 @@
 		<nav class="hidden items-center gap-1 md:flex" [attr.aria-label]="'Main' | t">
 			@for (link of links; track link.path) {
 				<a
-					class="inline-flex h-9 items-center gap-2 rounded-lg px-3 text-sm font-medium text-mute! aria-[current=page]:bg-soft aria-[current=page]:text-fg!"
+					class="inline-flex h-9 items-center gap-2 rounded-lg px-3 text-sm font-medium text-mute! aria-[current=page]:bg-soft aria-[current=page]:text-brand!"
 					[routerLink]="link.path"
 					[attr.aria-current]="nav.isActive(link) ? 'page' : null"
 				>
@@ -38,7 +38,7 @@
 
 		<div class="flex shrink-0 items-center gap-1 sm:gap-2">
 			<button
-				class="ds-btn ds-btn-ghost size-10 !p-0"
+				class="ds-btn ds-btn-ghost size-11 !p-0"
 				type="button"
 				[attr.aria-label]="(sharing.copied() ? 'Link copied' : 'Share this page') | t"
 				[attr.title]="(sharing.copied() ? 'Link copied' : 'Share this page') | t"
@@ -51,7 +51,7 @@
 			}}</span>
 
 			<a
-				class="ds-btn ds-btn-outline size-10 overflow-hidden rounded-full !p-0 sm:size-11"
+				class="ds-btn ds-btn-outline size-11 overflow-hidden rounded-full !p-0"
 				routerLink="/profile"
 				[attr.aria-label]="(user() ? 'Your profile' : 'Sign in') | t"
 			>

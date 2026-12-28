@@ -1,4 +1,5 @@
 <section class="mx-auto flex w-full max-w-2xl flex-col gap-5 px-4 pb-10 pt-4 sm:px-6">
+	<h1 class="sr-only">{{ 'Climb' | t }}</h1>
 	@if (problem(); as current) {
 		@if (outcome(); as result) {
 			<article class="ds-card flex flex-col gap-4 p-5 sm:p-6" role="status">
@@ -38,5 +39,7 @@
 		<div class="ds-card items-start gap-3 p-5">
 			<p>{{ 'No questions for this topic yet.' | t }}</p>
 		</div>
+	} @else {
+		<p class="text-sm text-mute" role="status">{{ 'Loading' | t }}</p>
 	}
 </section>
