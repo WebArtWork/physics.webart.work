@@ -503,6 +503,9 @@
 	}
 }
 
+/* Keyboard focus stays visible over the hover border and the dark theme's own field shadow. */
+.ds .ds-input:focus-visible,.ds .ds-textarea:focus-visible,.ds .ds-select:focus-visible{outline:2px solid var(--ring,var(--primary,oklch(0.45 0.15 264)));outline-offset:2px}
+
 /* Selection adopts the accent, matching the real systems */
 .ds ::selection {
 	background: var(--primary, oklch(0.45 0.15 264));
