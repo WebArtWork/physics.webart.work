@@ -3,8 +3,8 @@
 	color-scheme: light;
 
 	/* brand / actions */
-	--c-primary: #d7d71d;
-	--c-primary-hover: #c5c519;
+	--c-primary: var(--primary);
+	--c-primary-hover: color-mix(in srgb, var(--primary), var(--foreground) 12%);
 	--c-secondary: #c53d3d;
 	--c-secondary-hover: #962a2a;
 
@@ -49,6 +49,13 @@
 	--sp-16: 72px;
 	--sp-20: 96px;
 
+	/* World controls sit over the same 3D scene in both themes. */
+	--world-sky: #e9e1f2;
+	--world-panel: #35244e;
+	--world-press: #563b91;
+	--world-text: #ffffff;
+	--world-text-soft: #eadcf6;
+
 	/* layout */
 	--container: 1210px;
 	--gutter: 10px;
@@ -60,7 +67,7 @@
 	--motion-slow: 0.4s;
 
 	/* focus */
-	--focus-ring: 0 0 0 3px rgba(215, 215, 29, 0.35);
+	--focus-ring: 0 0 0 3px color-mix(in srgb, var(--ring) 60%, transparent);
 }
 
 /* ========= modes ========= */
@@ -84,7 +91,7 @@ html[data-mode='dark'] {
 	--c-placeholder: #d3cdcd;
 
 	/* focus (keeps using primary) */
-	--focus-ring: 0 0 0 3px rgba(215, 215, 29, 0.35);
+	--focus-ring: 0 0 0 3px color-mix(in srgb, var(--ring) 60%, transparent);
 }
 
 /* ========= density ========= */
