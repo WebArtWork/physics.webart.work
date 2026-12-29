@@ -36,11 +36,5 @@ __screenshots__/
 .DS_Store
 Thumbs.db
 
-# Chess import working files (SQLite state, engine cache, samples)
-/tools/chess-import/.work/
-
-# importer test cache
-/tools/chess-import/node_modules
-
 # Local build and visual review artifacts
 /output/
