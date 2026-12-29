@@ -1,0 +1,23 @@
+{
+  "name": "Physics",
+  "short_name": "Physics",
+  "description": "171 physics theories in English and Ukrainian, with short explanations, detailed lessons, formulas and worked examples.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#EFEEEA",
+  "theme_color": "#563b91",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
